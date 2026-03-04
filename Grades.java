@@ -1,6 +1,6 @@
 /*
- *  Programmer Name:        Mari Campbell
- *  Class and Semester:     CIS 1068 Section 005 Spring 2024
+ *  Programmer Name:        Mari xxxxxxx
+ *  Class and Semester:     CIS 1xx8 Section 005 Spring 2024
  *  Date:                   Monday, Febuary 5, 2024
  *  Name:                   grades
  *  Description:            Users will provide some information about their performance during the semester 
@@ -127,4 +127,5 @@ public class Grades {
     }
     
 }
+
 
